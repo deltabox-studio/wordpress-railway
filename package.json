@@ -1,6 +1,6 @@
 {
   "name": "wordpress-railway",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "WordPress on Railway | Node.js/Docker | Zero Config | Seamless Local Dev (custom plugins/themes/uploads)",
   "type": "module",
   "scripts": {

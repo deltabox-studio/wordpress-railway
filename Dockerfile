@@ -1,4 +1,4 @@
-FROM wordpress:php8.4-apache
+FROM wordpress:php8.5-apache
 
 USER root
 
